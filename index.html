@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Tech Summit 2026</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="hero">
+        <div class="hero-content">
+            <span class="badge">Annual Conference</span>
+            <h1>Global Tech Summit 2026</h1>
+            <p class="subtitle">Shaping the Future of Artificial Intelligence and Web Technologies</p>
+            <div class="event-meta">
+                <span><i class="fa-regular fa-calendar"></i> October 15-16, 2026</span>
+                <span><i class="fa-solid fa-location-dot"></i> Moscone Center, San Francisco</span>
+            </div>
+            <div class="hero-buttons">
+                <a href="#rsvp" class="btn primary-btn">Secure Your Spot</a>
+                <a href="#details" class="btn secondary-btn">Learn More</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="countdown-section">
+            <h2>Event Starts In</h2>
+            <div class="countdown" id="countdown">
+                <div class="time-box">
+                    <span id="days">00</span>
+                    <p>Days</p>
+                </div>
+                <div class="time-box">
+                    <span id="hours">00</span>
+                    <p>Hours</p>
+                </div>
+                <div class="time-box">
+                    <span id="minutes">00</span>
+                    <p>Minutes</p>
+                </div>
+                <div class="time-box">
+                    <span id="seconds">00</span>
+                    <p>Seconds</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="details" class="details-section">
+            <div class="container">
+                <div class="about">
+                    <h2>About The Event</h2>
+                    <p>Join over 5,000 industry leaders, developers, and tech enthusiasts for two days of immersive keynotes, workshops, and networking. Discover the latest trends in AI, cloud computing, and next-generation web frameworks.</p>
+                    <div class="host-info">
+                        <div>
+                            <h4>Hosted By</h4>
+                            <p>TechNova Solutions</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="highlights">
+                    <h2>Event Highlights</h2>
+                    <ul class="highlight-list">
+                        <li><i class="fa-solid fa-microphone-lines"></i> 50+ Expert Speakers</li>
+                        <li><i class="fa-solid fa-laptop-code"></i> Hands-on Workshops</li>
+                        <li><i class="fa-solid fa-people-group"></i> Exclusive Networking Sessions</li>
+                        <li><i class="fa-solid fa-rocket"></i> Startup Pitch Competitions</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="schedule-section">
+            <h2>Schedule Overview</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="time">09:00 AM</div>
+                    <div class="content">
+                        <h3>Registration & Breakfast</h3>
+                        <p>Get your badge and start networking.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="time">10:00 AM</div>
+                    <div class="content">
+                        <h3>Opening Keynote</h3>
+                        <p>The Future of AI by Dr. Elena Rostova.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="time">12:30 PM</div>
+                    <div class="content">
+                        <h3>Networking Lunch</h3>
+                        <p>Catered lunch at the main hall.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="time">02:00 PM</div>
+                    <div class="content">
+                        <h3>Breakout Sessions</h3>
+                        <p>Choose from 5 different tech tracks.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="location-section">
+            <h2>Venue & Location</h2>
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.2843058862957!2d-122.40428578468205!3d37.78342417975765!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x808580879b6d3a51%3A0x6b876fc15c5af719!2sMoscone%20Center!5e0!3m2!1sen!2sus!4v1689000000000!5m2!1sen!2sus" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </section>
+
+        <section id="rsvp" class="rsvp-section">
+            <div class="rsvp-card">
+                <h2>Ready to Join Us?</h2>
+                <p>Reserve your ticket today before they sell out!</p>
+                <form class="rsvp-form" onsubmit="event.preventDefault(); alert('RSVP Successful! See you there.');">
+                    <input type="text" placeholder="Full Name" required>
+                    <input type="email" placeholder="Email Address" required>
+                    <select required>
+                        <option value="" disabled selected>Ticket Type</option>
+                        <option value="general">General Admission</option>
+                        <option value="vip">VIP Pass</option>
+                        <option value="student">Student Pass</option>
+                    </select>
+                    <button type="submit" class="btn primary-btn submit-btn">Confirm RSVP</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 TechNova Solutions. All rights reserved.</p>
+        <div class="social-links">
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
